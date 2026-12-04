@@ -136,3 +136,12 @@ button.config-item-status {
 }
 .pagination .page-item.active .page-link { background: #2563ff; border-color: #2563ff; color: #fff; }
 .pagination .page-item.disabled .page-link { background: transparent; color: #5d6f86; }
+
+/* Listas desplegables: sin esto las opciones salen en blanco sobre blanco */
+select { color-scheme: dark; }
+select option,
+select optgroup {
+    background-color: #132238;
+    color: #fff;
+}
+select option:disabled { color: #7f8ea3; }
