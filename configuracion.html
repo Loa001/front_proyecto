@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeSecure - Configuración</title>
+
+    <!-- Bootstrap v4 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+            <!-- ================= HEADER ================= -->
+            <header class="topbar">
+
+                <div class="topbar-left">
+    
+                    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+    
+                    <div class="header-logo">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <h2>HomeSecure</h2>
+                    </div>
+    
+                </div>
+    
+                <div class="user-area">
+                    <div class="notification" title="Alertas abiertas">
+                        <i class="fa-regular fa-bell"></i>
+                        <span hidden>0</span>
+                    </div>
+    
+                    <div class="usuario">
+                        <div class="avatar">
+                            <img src="https://img.magnific.com/vector-premium/hombre-profesional-negocios-casual-joven-icono-avatar-ilustracion_1277826-623.jpg?semt=ais_hybrid&w=740&q=80" alt="fotoPerfil">
+                        </div>
+                    </div>
+                </div>
+    
+            </header>
+    
+    
+    
+        <!-- ================= SIDEBAR ================= -->
+    
+        <aside class="sidebar">
+    
+            <nav>
+    
+                <a href="index2.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+                <a href="camaras.html"><i class="fa-solid fa-video"></i> Cámaras</a>
+                <a href="sensores.html"><i class="fa-solid fa-paperclip"></i> Sensores</a>
+                <a href="eventos.html"><i class="fa-regular fa-bell"></i> Eventos</a>
+                <a href="historial.html"><i class="fa-regular fa-clock"></i> Historial</a>
+                <a href="automatizacion.html"><i class="fa-solid fa-toggle-on"></i> Automatizaciones</a>
+                <a href="configuracion.html" class="active"><i class="fa-solid fa-gear"></i> Configuración</a>
+                <a href="usuarios.html"><i class="fa-solid fa-users"></i> Usuarios</a>
+                <a href="index.html"><i class="fa-solid fa-sign-out-alt"></i> Salir</a>
+    
+            </nav>
+    
+            <div class="system-status">
+    
+                <div class="status-header">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <div class="status-info">
+                        <h6>Sistema</h6>
+                        <span class="badge badge-secondary">…</span>
+                    </div>
+                </div>
+    
+                <div class="status-info">
+                    <p>Modo actual</p>
+                    <select class="Opciones" aria-label="Modo actual">
+                    <option value="HOME">Casa</option>
+                    <option value="NIGHT">Modo noche</option>
+                    <option value="VACATION">Casa de Vacaciones</option>
+                    <option value="BUSINESS">Negocio</option>
+                </select>
+                    
+                </div>
+                <hr>
+    
+                <div class="usuario">
+                        <div class="usuario-info">
+                            <h4>…</h4>
+                            <p></p>
+                        </div>
+                        <div class="avatar"> 
+                            <img src="https://img.magnific.com/vector-premium/hombre-profesional-negocios-casual-joven-icono-avatar-ilustracion_1277826-623.jpg?semt=ais_hybrid&w=740&q=80" alt="fotoPerfil">
+                        </div>
+                    </div>
+                <div class="comunicacion">
+                        <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#modal-contacto" data-whatever="@getbootstrap">Necesita ayuda?</button>
+                    </div>
+                </div>
+    
+    
+    
+        </aside>
+    
+        <!-- Modal fuera del sidebar-->
+    
+            <div class="modal fade" id="modal-contacto" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog" role="document">
+                    <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel">Comunicate con nosotros!</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <form>
+                        <div class="form-group">
+                            <label for="recipient-name" class="col-form-label">Numero de contacto:</label>
+                            <input type="text" class="form-control" id="recipient-name">
+                        </div>
+                        <div class="form-group">
+                            <label for="message-text" class="col-form-label">Mensaje:</label>
+                            <textarea class="form-control" id="message-text"></textarea>
+                        </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                        <button type="button" class="btn btn-primary" data-dismiss="modal">Enviar mensaje</button>
+                    </div>
+                    </div>
+                </div>
+                </div>
+    
+    
+        <!-- ================= OVERLAY (fondo oscuro al abrir el sidebar) ================= -->
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    
+
+    <!-- ================= CONTENIDO ================= -->
+
+    <main class="main-content">
+
+     <div>
+                <h1>Configuración</h1>
+                <p>Administra cámaras, sensores y preferencias del sistema</p>
+    </div>
+
+
+
+        <!-- Pestañas de configuración -->
+
+        <div class="config-tabs">
+            <button class="config-tab active" data-tab="camaras"><i class="fa-solid fa-video"></i> Cámaras</button>
+            <button class="config-tab" data-tab="sensores"><i class="fa-solid fa-paperclip"></i> Sensores</button>
+            <button class="config-tab" data-tab="general"><i class="fa-solid fa-sliders"></i> General</button>
+        </div>
+
+        <!-- ============ PANEL: CÁMARAS ============ -->
+
+        <section class="config-panel" id="panel-camaras">
+
+            <div class="config-section">
+
+                <div class="section-title">
+                    <h2>Cámaras registradas</h2>
+                    <button type="button" class="btn-add needs-devices" id="btn-agregar-camara">
+                        <i class="fa-solid fa-plus"></i> Agregar cámara
+                    </button>
+                </div>
+
+                <!-- Formulario para agregar/editar cámara -->
+                <form class="config-form" id="form-camara">
+
+                    <input type="hidden" id="cam-editando-id" value="">
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="cam-nombre">Nombre de la cámara</label>
+                            <input type="text" id="cam-nombre" placeholder="Ej. Cámara Patio" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="cam-ubicacion">Ubicación</label>
+                            <input type="text" id="cam-ubicacion" placeholder="Ej. Patio trasero">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="cam-ip">Dirección IP / URL RTSP</label>
+                            <input type="text" id="cam-ip" placeholder="192.168.1.20 o rtsp://..." required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="cam-tipo">Tipo</label>
+                            <select id="cam-tipo">
+                                <option>Interior</option>
+                                <option>Exterior</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn-cancel" id="btn-cancelar-camara">Cancelar</button>
+                        <button type="submit" class="btn-save" id="btn-guardar-camara">Guardar cámara</button>
+                    </div>
+
+                </form>
+
+                <!-- Listado de cámaras (generado dinámicamente desde js/configuracion-camaras.js) -->
+                <div class="config-list" id="lista-camaras"></div>
+
+            </div>
+
+        </section>
+
+        <!-- ============ PANEL: SENSORES ============ -->
+
+        <section class="config-panel" id="panel-sensores" style="display:none;">
+
+            <div class="config-section">
+
+                <div class="section-title">
+                    <h2>Sensores registrados</h2>
+                    <button type="button" class="btn-add needs-devices" id="btn-agregar-sensor">
+                        <i class="fa-solid fa-plus"></i> Agregar sensor
+                    </button>
+                </div>
+
+                <!-- Formulario para agregar sensor -->
+                <form class="config-form" id="form-sensor">
+<input type="hidden" id="sen-editando-id">
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="sen-nombre">Nombre del sensor</label>
+                            <input type="text" id="sen-nombre" placeholder="Ej. Sensor Ventana Cocina" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="sen-tipo">Tipo de sensor</label>
+                            <select id="sen-tipo">
+<option value="DOOR_WINDOW_SENSOR">Puerta / Ventana</option>
+<option value="MOTION_SENSOR">Movimiento</option>
+<option value="SMOKE_SENSOR">Humo</option>
+<option value="GLASS_BREAK_SENSOR">Rotura de vidrio</option>
+<option value="WATER_LEAK_SENSOR">Fuga de agua</option>
+</select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="sen-zona">Zona</label>
+                            <input type="text" id="sen-zona" placeholder="Ej. Cocina">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="sen-id">ID del dispositivo</label>
+                            <input type="text" id="sen-id" placeholder="Se genera solo (ej. SNS-009)" maxlength="30">
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn-cancel" id="btn-cancelar-sensor">Cancelar</button>
+                        <button type="submit" class="btn-save">Guardar sensor</button>
+                    </div>
+
+                </form>
+
+                <!-- Listado de sensores -->
+                <div class="config-list" id="lista-sensores"></div>
+
+            </div>
+
+        </section>
+
+        <!-- ============ PANEL: GENERAL ============ -->
+
+        <section class="config-panel" id="panel-general" style="display:none;">
+
+            <div class="config-section">
+
+                <div class="section-title">
+                    <h2>Preferencias generales</h2>
+                </div>
+
+                <div class="pref-list">
+<div class="pref-item">
+<div class="pref-info">
+<h4>Notificaciones push</h4>
+<p>Recibe alertas en tiempo real mientras tienes HomeSecure abierto</p>
+</div>
+<label class="switch">
+<input type="checkbox" id="pref-push" aria-label="Notificaciones push">
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="pref-item">
+<div class="pref-info">
+<h4>Notificaciones por correo</h4>
+<p id="nota-correo">Recibe un correo por cada incidente confirmado</p>
+</div>
+<label class="switch">
+<input type="checkbox" id="pref-correo" aria-label="Notificaciones por correo">
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="pref-item">
+<div class="pref-info">
+<h4>Sirena en alerta alta</h4>
+<p>Activa la sirena automáticamente ante alertas de prioridad alta</p>
+</div>
+<label class="switch">
+<input type="checkbox" id="pref-sirena" aria-label="Sirena en alerta alta">
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="pref-item">
+<div class="pref-info">
+<h4>Grabación continua</h4>
+<p>Muestra las cámaras en modo de grabación constante</p>
+</div>
+<label class="switch">
+<input type="checkbox" id="pref-grabacion" aria-label="Grabación continua">
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="pref-item">
+<div class="pref-info">
+<h4>Chat de Telegram</h4>
+<p id="nota-telegram">Escribe el ID de chat para recibir alertas en Telegram</p>
+</div>
+<div class="form-field"><input type="text" id="pref-telegram" placeholder="Ej. 123456789" maxlength="40" aria-label="ID de chat de Telegram"></div>
+<button type="button" class="btn-save" id="btn-telegram">Guardar</button>
+</div>
+</div>
+
+            </div>
+
+        <div class="config-section needs-devices" id="seccion-clave" hidden>
+<div class="section-title"><h2>Conectar dispositivos reales</h2></div>
+<p>Los equipos físicos (ESP32, Raspberry Pi, etc.) reportan sus eventos con esta clave:</p>
+<code class="hs-code" id="clave-dispositivos"></code>
+<div class="hs-actions">
+<button type="button" class="hs-btn" id="btn-copiar-clave">Copiar clave</button>
+<button type="button" class="hs-btn danger" id="btn-nueva-clave">Generar otra clave</button>
+</div>
+<p style="margin-top:14px">Ejemplo:</p>
+<code class="hs-code" id="ejemplo-dispositivo"></code>
+</div>
+
+</section>
+
+    </main>
+
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+    <script src="js/api.js"></script>
+    <script src="js/javascript.js"></script>
+    <script src="js/camaras-store.js"></script>
+    <script src="js/configuracion-camaras.js"></script>
+    <script src="js/configuracion.js"></script>
+</body>
+</html>
